@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán - Remember English</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/checkout.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/favicon-32x32.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>Remember English</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="listen.html">🎧 Listen</a></li>
+                <li><a href="write.html">✍️ Write</a></li>
+                <li><a href="./complain.html">✉ Complain</a></li>
+             
+                <li>
+                    <button id="user-btn" class="btn-user">
+                        <i class="fas fa-user-circle"></i>
+                        <span id="username">Guest</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <a href="write.html" class="btn-back"><i class="fas fa-arrow-left"></i></a>
+                <h2><i class="fas fa-shopping-cart"></i> Thanh Toán</h2>
+            </div>
+
+            <div class="product-summary" id="product-summary"></div>
+
+            <div class="payment-details">
+                <div class="price-row">
+                    <span>Thành tiền:</span>
+                    <span class="total-price" id="total-price">$0</span>
+                </div>
+
+                <div class="qr-section">
+                    <div id="qrcode"></div>
+                    <p><i class="fas fa-qrcode"></i> QUÉT MÃ QR</p>
+                </div>
+
+                <p class="payment-instruction">
+                    Vui lòng quét mã QR trên ứng dụng ngân hàng hoặc ví điện tử để hoàn tất thanh toán.
+                </p>
+
+                <button class="btn-confirm" id="btn-confirm">
+                    <i class="fas fa-check-circle"></i> Tôi đã chuyển khoản thành công
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div class="success-overlay" id="success-overlay">
+        <div class="success-box">
+            <i class="fas fa-check-circle"></i>
+            <h2>Thanh Toán Thành Công!</h2>
+            <p style="color: #aaa; margin-top: 10px;">Cảm ơn bạn đã mua sách tại Remember English. Hệ thống đang phê duyệt hóa đơn.</p>
+            <button class="btn-home" onclick="window.location.href='write.html'">Quay lại Cửa Hàng</button>
+        </div>
+    </div>
+  
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Remember English</h3>
+                <p>Nền tảng hỗ trợ học tiếng Anh toàn diện qua các kỹ năng Nghe, Nói, Đọc, Viết một cách bài bản và hiệu quả.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4 style="margin-bottom: 15px;"></h4>
+                <ul>
+                    <li><a href="listen.html">Nghe (Listen)</a></li>
+                    <li><a href="write.html">Viết (Write)</a></li>
+                   
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4 style="margin-bottom: 15px;">Liên hệ</h4>
+                <p><i class="fas fa-envelope"></i> huenguyenhp2284@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +0916949916</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+                 &copy; 2026 Remember English. Lê Hoàng Ân.   
+        </div>
+    </footer>
+
+    <script src="./js/checkout.js"></script>
+</body>
+</html>
